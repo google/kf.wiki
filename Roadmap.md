@@ -1,7 +1,6 @@
 ## CUJ: An operator can install Kf into a new GKE cluster
 
-* Priority: 0
-* Milestone: [0.1](../milestone/1)
+### Milestone: [0.1](../milestone/1)
 
 ### Stories/Projects
 * [As an operator, I know how to create a new GKE cluster suitable for Kf because I intend to migrate CF apps to Kf](../projects/5)
@@ -12,8 +11,8 @@
 
 
 ## CUJ: A developer can deploy and manage an app using Kf
-* Priority: 0
-* Milestone: [0.1](../milestone/1)
+
+### Milestone: [0.1](../milestone/1)
 
 ### Stories/Projects
 * [As a developer, I can deploy a CF application that has a manifest that includes routes](../projects/9)
@@ -23,3 +22,7 @@
 * [As a developer, I can manage a deployed applications lifecycle, including `stop`, `delete`, and `scale` events](../projects/13)
 * [As a developer, I can view logs for my application](../projects/14)
 * [As a developer, I can use the `kf` CLI to list, provision, bind, unbind, and delete services](../projects/15)
+
+## CUJ: An administrator can control authorization and policy for Kf in a way that is similar to CF
+
+### Milestone: [0.2](../milestone/2)
