@@ -1,1 +1,1 @@
-Welcome to the kf wiki!
+[Roadmap and Critical User Journeys](../roadmap)
